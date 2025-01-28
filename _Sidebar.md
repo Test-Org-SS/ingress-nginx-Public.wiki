@@ -35,7 +35,7 @@
   - How to contribute to the repository
   - Reporting bugs and submitting PRs
 
-- **🚧 [[Roadmap & Future Enhancements](https://github.com/Test-Org-SS/ingress-nginx-Public/wiki#2--installation-guide)](#roadmap-future-enhancements)**  
+- **🚧 [[Roadmap & Future Enhancements](https://github.com/Test-Org-SS/ingress-nginx-Public/wiki/Roadmap-&-Future-Enhancements)](#roadmap-future-enhancements)**  
   - Features to look forward to
   - Community feedback and development goals
 
