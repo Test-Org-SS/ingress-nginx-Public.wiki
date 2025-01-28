@@ -7,7 +7,7 @@
   - Overview of the project and its purpose
   - Key features and use cases
   
-- **📦 [[Installation Guide](https://chatgpt.com/#installation-guide)](#installation-guide)**  
+- **📦 [[Installation Guide](https://github.com/Test-Org-SS/ingress-nginx-Public/wiki#2--installation-guide)](#installation-guide)**  
   - Step-by-step installation using Helm and kubectl
   - Prerequisites and system requirements
 
@@ -27,7 +27,7 @@
   - Resolving common issues
   - Frequently asked questions
 
-- **🛠️ [[Advanced Features](https://github.com/Test-Org-SS/ingress-nginx-Public/wiki#2--installation-guide](#advanced-features)**  
+- **🛠️ [[Advanced Features](https://github.com/Test-Org-SS/ingress-nginx-Public/wiki#2--installation-guide)](#advanced-features)**  
   - Rate limiting, traffic splitting, custom configurations
   - Use cases for complex deployments
 
