@@ -7,7 +7,7 @@
   - Overview of the project and its purpose
   - Key features and use cases
   
-- **📦 [[Installation Guide](https://github.com/Test-Org-SS/ingress-nginx-Public/wiki#2--installation-guide)](#installation-guide)**  
+- **📦 [[Installation Guide](https://github.com/Test-Org-SS/ingress-nginx-Public/wiki/%F0%9F%93%A6-Installation-Guide)](#installation-guide)**  
   - Step-by-step installation using Helm and kubectl
   - Prerequisites and system requirements
 
@@ -15,7 +15,7 @@
   - Customizing ingress rules
   - Advanced configurations and annotations
 
-- **🌟 [[Usage and Best Practices](https://github.com/Test-Org-SS/ingress-nginx-Public/wiki#2--installation-guide)](#usage-and-best-practices)**  
+- **🌟 [[Usage and Best Practices](https://github.com/Test-Org-SS/ingress-nginx-Public/wiki/%F0%9F%9A%80-Usage-and-Best-Practices)](#usage-and-best-practices)**  
   - Best practices for scaling and securing
   - Common use cases with examples
 
