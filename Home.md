@@ -1,7 +1,7 @@
 ![](https://docs.nginx.com/images/icons/NGINX-Part-of-F5-horiz-all-white-525x208@2x.png)
 ---
 
-### 1. **🌐 Introduction to ingress-nginx-Public**
+### 1. **🌐 Introduction to ingress-nginx**
    **Description**:  
    Welcome to the official wiki for **ingress-nginx-Public**! 🚀 This repository provides an easy-to-setup, customizable ingress controller for your Kubernetes cluster. Let’s get you started with deploying and managing NGINX as your ingress gateway for public-facing services.
 
