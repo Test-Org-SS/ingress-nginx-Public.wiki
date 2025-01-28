@@ -1,0 +1,22 @@
+```mermaid
+graph TD;
+    A[2024 Q1]-->B[Feature 1: Installations & Easy Setup];
+    A-->C[Feature 2: TLS Support & Security Enhancements];
+    B-->D[Done];
+    C-->D;
+    E[2024 Q2]-->F[Feature 3: Performance Optimization];
+    E-->G[Feature 4: Advanced Rate Limiting];
+    F-->D;
+    G-->D;
+    H[2024 Q3]-->I[Feature 5: Multi-Cluster Support];
+    H-->J[Feature 6: Traffic Splitting & Blue/Green Deployments];
+    I-->D;
+    J-->D;
+    K[2024 Q4]-->L[Feature 7: Auto-Scaling Ingress Controllers];
+    K-->M[Feature 8: Expanded Metrics & Monitoring];
+    L-->D;
+    M-->D;
+    N[2025 Q1]-->O[Feature 9: Full API Integration & Automation];
+    N-->P[Feature 10: Community-driven Enhancements];
+    O-->D;
+    P-->D;
