@@ -39,7 +39,7 @@
   - Features to look forward to
   - Community feedback and development goals
 
-- **💬 [[Community & Support](https://github.com/kubernetes/ingress-nginx)](#community-support)**  
+- **💬 [[Community & Support](https://github.com/Test-Org-SS/ingress-nginx-Public/wiki/%F0%9F%93%9D-Contributing-to-ingress%E2%80%90nginx%E2%80%90Public)](#community-support)**  
   - Links to community discussions
   - Contact for support
 
